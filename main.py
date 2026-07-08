@@ -48,7 +48,7 @@ async def observability_and_cors_middleware(request: Request, call_next):
 @app.get("/work")
 async def do_work(n: int = 0):
     return {
-        "email": "your-registered-email@example.com", # <-- DHYAN SE UPDATE KARIYE!
+        "email": "24f1000387@ds.study.iitm.ac.in", 
         "done": n
     }
 
